@@ -8,7 +8,7 @@ I'm a recent graduate and aspiring AI safety researcher focusing on mechanistic 
 - **[PygameGravitySimulator](link)** - Gravity Simulation I created a few years ago for the YouTube channel ZiggyDEV: www.youtube.com/@ZiggyDEV 
 
 **Contact Me**
-**Links** [Email](ggrainger34@gmail.com)
+[Email](ggrainger34@gmail.com) · [LinkedIn](https://www.linkedin.com/in/george-grainger-b0a461293/)
 <!--
 **ggrainger34/ggrainger34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
