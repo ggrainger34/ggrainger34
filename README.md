@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+I'm a recent graduate and aspiring AI safety researcher focusing on mechanistic interpretability. Right now I'm reimplementing papers and trying to build as much knowledge as I can.
+
+**Selected Work**
+- **[LLM-From-Scratch](link)** - Custom Byte-Pair Encoding (BPE) tokeniser and transformer architecture built from scratch in PyTorch.
+- **[NeuralNetworksFromScratch-DigitRecognitionWithNumPY](link)** - Implementing a MLP model for digit recognition on MNIST using only Python and NumPy (no built-in ML modules).
+
+
 <!--
 **ggrainger34/ggrainger34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
