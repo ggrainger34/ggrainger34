@@ -5,7 +5,7 @@ I'm a recent graduate and aspiring AI safety researcher focusing on mechanistic 
 **Selected Work**
 - **[LLM-From-Scratch](link)** - Custom Byte-Pair Encoding (BPE) tokeniser and transformer architecture built from scratch in PyTorch.
 - **[NeuralNetworksFromScratch-DigitRecognitionWithNumPY](link)** - Implemented a MLP model for digit recognition on MNIST using only Python and NumPy (no built-in ML modules).
-- **[PygameGravitySimulator]** - Gravity Simulation I created a few years ago for the YouTube channel ZiggyDEV: www.youtube.com/@ZiggyDEV 
+- **[PygameGravitySimulator](link)** - Gravity Simulation I created a few years ago for the YouTube channel ZiggyDEV: www.youtube.com/@ZiggyDEV 
 
 <!--
 **ggrainger34/ggrainger34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
